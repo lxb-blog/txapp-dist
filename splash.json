@@ -1,0 +1,34 @@
+{
+  "version": 1796703042,
+  "images": [
+    {
+      "name": "newyear",
+      "url": "https://lxb-blog.github.io/txapp-dist/splash/newyear.jpg?v=9a6d3c0b",
+      "kind": "holiday",
+      "from": "01-01",
+      "to": "01-01"
+    },
+    {
+      "name": "p0",
+      "url": "https://lxb-blog.github.io/txapp-dist/splash/p0.jpg?v=68029f51",
+      "kind": "normal"
+    },
+    {
+      "name": "p1-2",
+      "url": "https://lxb-blog.github.io/txapp-dist/splash/p1-2.jpg?v=212835c0",
+      "kind": "normal"
+    },
+    {
+      "name": "p1",
+      "url": "https://lxb-blog.github.io/txapp-dist/splash/p1.jpg?v=a5df32ca",
+      "kind": "normal"
+    },
+    {
+      "name": "spring",
+      "url": "https://lxb-blog.github.io/txapp-dist/splash/spring.jpg?v=8d48ca23",
+      "kind": "holiday",
+      "from": "2027-02-06",
+      "to": "2027-02-12"
+    }
+  ]
+}

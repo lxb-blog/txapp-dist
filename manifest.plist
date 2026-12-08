@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>items</key>
+  <array>
+    <dict>
+      <key>assets</key>
+      <array>
+        <dict>
+          <key>kind</key><string>software-package</string>
+          <key>url</key><string>https://lxb-blog.github.io/txapp-dist/TXApp.ipa</string>
+        </dict>
+        <dict>
+          <key>kind</key><string>display-image</string>
+          <key>needs-shine</key><false/>
+          <key>url</key><string>https://lxb-blog.github.io/txapp-dist/icon-57.png</string>
+        </dict>
+        <dict>
+          <key>kind</key><string>full-size-image</string>
+          <key>needs-shine</key><false/>
+          <key>url</key><string>https://lxb-blog.github.io/txapp-dist/icon-512.png</string>
+        </dict>
+      </array>
+      <key>metadata</key>
+      <dict>
+        <key>bundle-identifier</key><string>app.honey9071.bronze1257</string>
+        <key>bundle-version</key><string>453</string>
+        <key>kind</key><string>software</string>
+        <key>title</key><string>糖心Vlog</string>
+        <key>subtitle</key><string>v4.0.52 (build 453)</string>
+      </dict>
+    </dict>
+  </array>
+</dict>
+</plist>
