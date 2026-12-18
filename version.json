@@ -1,0 +1,14 @@
+{
+  "version": "4.3.61",
+  "build": 526,
+  "notes": "手机端液态胶囊坞改为全宽布局：液态胶囊与「更多」圆钮铺满屏幕宽度（左右各留 14pt 边距），按钮按槽位均分\n胶囊内图标放大到 50pt、「更多」圆钮放大到 60pt（按屏宽自适应，极小屏自动收紧到 46pt），点击更轻松\n扇形展开按钮同步放大到 50pt，双圈半径与间距按按钮尺寸自动反推，仍不重叠、不越界\n液态滑块改为在槽位内居中滑动，选中态更贴合按钮",
+  "manifest": "https://lxb-blog.github.io/txapp-dist/manifest.plist",
+  "page": "https://lxb-blog.github.io/txapp-dist/",
+  "publishedAt": "2026-12-19T22:01:10+08:00",
+  "android": {
+    "version": "4.3.59",
+    "build": 524,
+    "apk": "https://lxb-blog.github.io/txapp-dist/TXApp-android.apk",
+    "notes": "手机端液态胶囊坞改为全宽布局：液态胶囊与「更多」圆钮铺满屏幕宽度（左右各留 14pt 边距），按钮按槽位均分\n胶囊内图标放大到 50pt、「更多」圆钮放大到 60pt（按屏宽自适应，极小屏自动收紧到 46pt），点击更轻松\n扇形展开按钮同步放大到 50pt，双圈半径与间距按按钮尺寸自动反推，仍不重叠、不越界\n液态滑块改为在槽位内居中滑动，选中态更贴合按钮"
+  }
+}
