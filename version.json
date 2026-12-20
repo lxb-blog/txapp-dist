@@ -1,0 +1,14 @@
+{
+  "version": "4.4.21",
+  "build": 564,
+  "notes": "修复 GetAV「系列」分类加载失败、提示「数据格式异常」：series 单复数同形，此前被拼成 seriess，导致接口路径、详情跳转地址和数据字段三处全错。\n修复 WKWebView / WebView 对 JSON 接口返回 `<pre>` 包装、HTML 转义或中转文本前缀时被误判为「数据格式异常」的问题。\n挑战页 / 错误页不再笼统提示「数据格式异常」，改为「页面需要人机验证，请完成验证后重试」等可诊断文案。\n修复应用内手动过盾验证框被裁切导致复选框点不到的问题，并完善验证冷却、注入时机与验证通过后接续加载的逻辑。\n清理 iOS 端 Swift 6 并发隔离相关编译警告与一处异步 API 调用警告。\nGetAV 目录解析兼容 data.series、items、results、裸数组等多种返回形态，并补充两端回归测试。\n版本号 4.4.21（构建号 564）。",
+  "manifest": "https://lxb-blog.github.io/txapp-dist/manifest.plist",
+  "page": "https://lxb-blog.github.io/txapp-dist/",
+  "publishedAt": "2026-12-26T17:53:29+08:00",
+  "android": {
+    "version": "4.4.21",
+    "build": 564,
+    "apk": "https://lxb-blog.github.io/txapp-dist/TXApp-android.apk",
+    "notes": "修复 GetAV「系列」分类加载失败、提示「数据格式异常」：series 单复数同形，此前被拼成 seriess，接口路径、详情跳转与数据字段全错。\n修复 JSON 接口返回 `<pre>` 包装、HTML 转义或中转文本前缀时被误判为「数据格式异常」。\n挑战页 / 错误页改为可诊断的提示文案，不再笼统报「数据格式异常」。\n修复应用内手动过盾验证框被裁切导致复选框点不到，增加验证冷却、文档起始注入、等待通行 Cookie 落盘与不兼容重试。\nGetAV 目录解析兼容 data.series、items、results、裸数组等多种返回形态，并补充回归测试。\n版本号 4.4.21（构建号 564）。"
+  }
+}
