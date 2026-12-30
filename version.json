@@ -1,0 +1,20 @@
+{
+  "version": "4.4.58",
+  "build": 605,
+  "notes": "修复 iOS 18 授权页上下黑边与内容被裁切的问题。",
+  "manifest": "https://lxb-blog.github.io/txapp-dist/manifest.plist?h=a25c2e08",
+  "page": "https://lxb-blog.github.io/txapp-dist/",
+  "publishedAt": "2026-12-30T20:10:43+08:00",
+  "android": {
+    "version": "4.4.58",
+    "build": 605,
+    "apk": "https://lxb-blog.github.io/txapp-dist/TXApp-android.apk?h=2967d80f",
+    "notes": "修复 iOS 18 授权页上下黑边与内容被裁切的问题。"
+  },
+  "unsigned": {
+    "ipa": "https://lxb-blog.github.io/txapp-dist/TXApp-unsigned.ipa?h=91360ffa",
+    "sha256": "91360ffa",
+    "size": 26266608
+  },
+  "signed_bundle_id": "app.honey9071.bronze1257"
+}
